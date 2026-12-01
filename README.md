@@ -1,4 +1,4 @@
-# 🎄 Darren's Advent of Code  🎄
+# 🎄 Darren's Advent of Code 🎄
 
 My solutions to the [Advent of Code][1] puzzles written in various
 programming languages. I love solving programming puzzles, and this
@@ -25,9 +25,9 @@ I have solutions in various forms for:
 
 ## Solutions by year
 
-| [2015](SCOREBOARD.md#2015) | [2016](SCOREBOARD.md#2016) | [2017](SCOREBOARD.md#2017) | [2018](SCOREBOARD.md#2018) | [2019](SCOREBOARD.md#2019) | [2020](SCOREBOARD.md#2020) | [2021](SCOREBOARD.md#2021) | [2022](SCOREBOARD.md#2022) | [2023](SCOREBOARD.md#2023) | [2024](SCOREBOARD.md#2024) | [2025](SCOREBOARD.md#2025) |
-| :------------------------: | :------------------------: | :------------------------: | :------------------------: | :------------------------: | :------------------------: | :------------------------: | :------------------------: | :------------------------: | :------------------------: | :------------------------: |
-|            50 ⭐️            |            50 ⭐️            |            50 ⭐️            |            50 ⭐️            |            50 ⭐️            |            50 ⭐️            |            42 ⭐️            |            50 ⭐️            |            50 ⭐️            |            50 ⭐️            |            24 ⭐️            |
+| [2015](SCOREBOARD.md#2015) | [2016](SCOREBOARD.md#2016) | [2017](SCOREBOARD.md#2017) | [2018](SCOREBOARD.md#2018) | [2019](SCOREBOARD.md#2019) | [2020](SCOREBOARD.md#2020) | [2021](SCOREBOARD.md#2021) | [2022](SCOREBOARD.md#2022) | [2023](SCOREBOARD.md#2023) | [2024](SCOREBOARD.md#2024) | [2025](SCOREBOARD.md#2025) | [2026](SCOREBOARD.md#2026) |
+| :------------------------: | :------------------------: | :------------------------: | :------------------------: | :------------------------: | :------------------------: | :------------------------: | :------------------------: | :------------------------: | :------------------------: | :------------------------: | -------------------------- |
+|           50 ⭐️            |           50 ⭐️            |           50 ⭐️            |           50 ⭐️            |           50 ⭐️            |           50 ⭐️            |           42 ⭐️            |           50 ⭐️            |           50 ⭐️            |           50 ⭐️            |           24 ⭐️            | 1 ⭐️                       |
 
 ## Input files
 
@@ -41,14 +41,15 @@ your own input by using the `-DAOC_INPUT_DIR=<some path>` command line
 option to any of the language runners.
 
 ### Answer files
+
 In addition to the raw input files mentioned above, I also store a
 `DD_answer.json` file for each day's problem that has the form of:
 
 ```json
 {
-  "name" : "Not Quite Lisp",
-  "answer1" : 42,
-  "answer2" : 4242
+  "name": "Not Quite Lisp",
+  "answer1": 42,
+  "answer2": 4242
 }
 ```
 
