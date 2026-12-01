@@ -316,3 +316,20 @@
 | [Day 10](https://adventofcode.com/2025/day/10) | Factory             | [day10.clj](clojure/src/aoc2025/day10.clj) |           -            |
 | [Day 11](https://adventofcode.com/2025/day/11) | Reactor             | [day11.clj](clojure/src/aoc2025/day11.clj) |           -            |
 | [Day 12](https://adventofcode.com/2025/day/12) | Christmas Tree Farm | [day12.clj](clojure/src/aoc2025/day12.clj) |           -            |
+
+## 2026
+
+|                      2 ⭐️                      | Title      |        [Clojure](clojure/README.md)        | [Dart](dart/README.md) |
+| :--------------------------------------------: | :--------- | :----------------------------------------: | :--------------------: |
+| [Day 01](https://adventofcode.com/2026/day/1)  | Dusty Shed | [day01.clj](clojure/src/aoc2026/day01.clj) |           -            |
+| [Day 02](https://adventofcode.com/2026/day/2)  | -          |                     -                      |           -            |
+| [Day 03](https://adventofcode.com/2026/day/3)  | -          |                     -                      |           -            |
+| [Day 04](https://adventofcode.com/2026/day/4)  | -          |                     -                      |           -            |
+| [Day 05](https://adventofcode.com/2026/day/5)  | -          |                     -                      |           -            |
+| [Day 06](https://adventofcode.com/2026/day/6)  | -          |                     -                      |           -            |
+| [Day 07](https://adventofcode.com/2026/day/7)  | -          |                     -                      |           -            |
+| [Day 08](https://adventofcode.com/2026/day/8)  | -          |                     -                      |           -            |
+| [Day 09](https://adventofcode.com/2026/day/9)  | -          |                     -                      |           -            |
+| [Day 10](https://adventofcode.com/2026/day/10) | -          |                     -                      |           -            |
+| [Day 11](https://adventofcode.com/2026/day/11) | -          |                     -                      |           -            |
+| [Day 12](https://adventofcode.com/2026/day/12) | -          |                     -                      |           -            |

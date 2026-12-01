@@ -10,7 +10,7 @@
 
 (def project-root "..")
 
-(def active-years (range 2015 2026))
+(def active-years (range 2015 2027))
 
 (defn days-per-year [year] (if (< year 2025) 25 12))
 

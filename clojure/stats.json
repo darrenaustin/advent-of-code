@@ -1242,6 +1242,17 @@
           "stars": 2
         }
       ]
+    },
+    {
+      "year": 2026,
+      "path": "src/aoc2026",
+      "days": [
+        {
+          "day": 1,
+          "path": "day01.clj",
+          "stars": 2
+        }
+      ]
     }
   ]
 }

@@ -25,7 +25,8 @@
           {:id :2022 :test-paths ["test/aoc2022"]}
           {:id :2023 :test-paths ["test/aoc2023"]}
           {:id :2024 :test-paths ["test/aoc2024"]}
-          {:id :2025 :test-paths ["test/aoc2025"]}]
+          {:id :2025 :test-paths ["test/aoc2025"]}
+          {:id :2026 :test-paths ["test/aoc2026"]}]
   :plugins [:kaocha.plugin/print-invocations
             :kaocha-plugins.timing/report-slow]
   :capture-output? true
