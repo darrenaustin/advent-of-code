@@ -240,4 +240,6 @@
    [aoc2025.day10]
    [aoc2025.day11]
    [aoc2025.day12]
-   [aoc2026.day01]))
+   [aoc2026.day01]
+   [aoc2026.day02]
+   [aoc2026.day03]))

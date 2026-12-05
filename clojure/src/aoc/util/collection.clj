@@ -194,6 +194,10 @@
           x
           (recur (next s) (conj seen x)))))))
 
+(defn remove-first [x items]
+  (let [[before after] (split-with #(not= x %) items)]
+    (concat before (rest after))))
+
 (defn rotate-left
   "Returns a seq with the elements of the collection rotated to the
    left by n places, wrapping around to the beginning."
