@@ -281,7 +281,6 @@
 
 ;; --- The Unified Grid Type ---
 
-(declare ->Grid)
 (declare format)
 (declare make-sparse-grid)
 

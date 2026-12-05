@@ -6,7 +6,7 @@
    [clojure.test :refer :all]))
 
 (deftest part1-example
-  (is "abcdffaa" (d/part1 "abcdefgh")))
+  (is (= "abcdffaa" (d/part1 "abcdefgh"))))
 
 (def answers (delay (day-answers 2015 11)))
 (def input (delay (d/input)))
