@@ -152,6 +152,14 @@
   ([n min-padding padding-char]
    (cl-format nil (str "~" min-padding ",'" padding-char "X") n)))
 
+(defn to-octal
+  "Converts a number to its octal string representation.
+   Supports optional minimum padding width and padding character (default '0')."
+  ([n] (cl-format nil "~O" n))
+  ([n min-padding] (cl-format nil (str "~" min-padding ",'0O") n))
+  ([n min-padding padding-char]
+   (cl-format nil (str "~" min-padding ",'" padding-char "O") n)))
+
 (defn to-binary
   "Converts a number to its binary string representation.
    Supports optional minimum padding width and padding character (default '0')."

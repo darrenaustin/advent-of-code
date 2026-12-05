@@ -169,6 +169,22 @@
     (is (= " 101" (s/to-binary 5 4 \space)))
     (is (= "_101" (s/to-binary 5 4 \_)))))
 
+(deftest to-octal-test
+  (testing "to-octal converts numbers to octal strings"
+    (is (= "7" (s/to-octal 7)))
+    (is (= "10" (s/to-octal 8)))
+    (is (= "77" (s/to-octal 63)))
+    (is (= "0" (s/to-octal 0))))
+
+  (testing "to-octal supports padding"
+    (is (= "007" (s/to-octal 7 3)))
+    (is (= "0077" (s/to-octal 63 4)))
+    (is (= "77" (s/to-octal 63 2))))
+
+  (testing "to-octal supports custom padding character"
+    (is (= "  7" (s/to-octal 7 3 \space)))
+    (is (= "__7" (s/to-octal 7 3 \_)))))
+
 (deftest string<-test
   (testing "string< checks for monotonically increasing order"
     (is (true? (s/string< "a" "b")))
