@@ -319,12 +319,12 @@
 
 ## 2026
 
-|                      8 ⭐️                      | Title                |        [Clojure](clojure/README.md)        | [Dart](dart/README.md) |
+|                     10 ⭐️                      | Title                |        [Clojure](clojure/README.md)        | [Dart](dart/README.md) |
 | :--------------------------------------------: | :------------------- | :----------------------------------------: | :--------------------: |
 | [Day 01](https://adventofcode.com/2026/day/1)  | Dusty Shed           | [day01.clj](clojure/src/aoc2026/day01.clj) |           -            |
 | [Day 02](https://adventofcode.com/2026/day/2)  | Fulminating Farmland | [day02.clj](clojure/src/aoc2026/day02.clj) |           -            |
 | [Day 03](https://adventofcode.com/2026/day/3)  | Foggy Forest         | [day03.clj](clojure/src/aoc2026/day03.clj) |           -            |
-| [Day 04](https://adventofcode.com/2026/day/4)  | -                    |                     -                      |           -            |
+| [Day 04](https://adventofcode.com/2026/day/4)  | Perilous Pier        | [day05.clj](clojure/src/aoc2026/day05.clj) |           -            |
 | [Day 05](https://adventofcode.com/2026/day/5)  | Rhythmic Factory     | [day05.clj](clojure/src/aoc2026/day05.clj) |           -            |
 | [Day 06](https://adventofcode.com/2026/day/6)  | -                    |                     -                      |           -            |
 | [Day 07](https://adventofcode.com/2026/day/7)  | -                    |                     -                      |           -            |

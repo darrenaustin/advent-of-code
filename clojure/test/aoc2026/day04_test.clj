@@ -1,0 +1,45 @@
+;; Test for aoc2026.day4
+(ns aoc2026.day04-test
+  (:require
+   [aoc.day :refer [day-answers]]
+   [aoc2026.day04 :as d]
+   [clojure.test :refer :all]))
+
+(def example1
+  "rgbrgbrgbr
+?rv
+o??v???y
+??bg?v??
+??b?????
+???")
+
+(def example2
+  "rro??
+?g
+?g???
+??r?????
+??g?
+??
+yy?v?o
+???v
+b?g??
+?y??v?or
+????r?o
+??
+?????
+?r??v?r")
+
+(deftest part1-example
+  (is (= 16 (d/part1 example1))))
+
+(deftest part2-example
+  (is (= 16 (d/part2 example2))))
+
+(def answers (delay (day-answers 2026 4)))
+(def input (delay (d/input)))
+
+(deftest part1-correct
+  (is (= (:answer1 @answers) (d/part1 @input))))
+
+(deftest part2-correct
+  (is (= (:answer2 @answers) (d/part2 @input))))
