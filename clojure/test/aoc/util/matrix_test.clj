@@ -33,3 +33,36 @@
     (is (= [[7 4 1] [8 5 2] [9 6 3]]
            (mat/rotate-right [[1 2 3] [4 5 6] [7 8 9]])))
     (is (= [[1]] (mat/rotate-right [[1]])))))
+
+(deftest multiply-test
+  (testing "multiply multiplies matrices"
+    (is (= [[19 22] [43 50]]
+           (mat/multiply [[1 2] [3 4]] [[5 6] [7 8]])))
+    (is (= [[1 0] [0 1]]
+           (mat/multiply [[1 0] [0 1]] [[1 0] [0 1]])))
+    (is (= [[4 5] [8 11]]
+           (mat/multiply [[1 2] [3 4]] [[0 1] [2 2]]))))
+
+  (testing "non-square matrices"
+    (is (= [[14] [32]]
+           (mat/multiply [[1 2 3] [4 5 6]] [[1] [2] [3]])))))
+
+(deftest multiply-vector-test
+  (testing "multiply-vector applies a matrix to a vector"
+    (is (= [17 39] (mat/multiply-vector [[1 2] [3 4]] [5 6])))
+    (is (= [5 6] (mat/multiply-vector [[1 0] [0 1]] [5 6])))
+    (is (= [-6 5] (mat/multiply-vector [[0 -1] [1 0]] [5 6])))))
+
+(deftest inverse-2x2-test
+  (testing "inverse-2x2 inverts with exact arithmetic"
+    (is (= [[-2 1] [3/2 -1/2]] (mat/inverse-2x2 [[1 2] [3 4]])))
+    (is (= [[1 0] [0 1]] (mat/inverse-2x2 [[1 0] [0 1]])))
+    (is (= [[0 1] [-1 0]] (mat/inverse-2x2 [[0 -1] [1 0]]))))
+
+  (testing "a matrix times its inverse is the identity"
+    (let [m [[2 3] [5 7]]]
+      (is (= [[1 0] [0 1]] (mat/multiply m (mat/inverse-2x2 m))))
+      (is (= [[1 0] [0 1]] (mat/multiply (mat/inverse-2x2 m) m)))))
+
+  (testing "singular matrices throw"
+    (is (thrown? clojure.lang.ExceptionInfo (mat/inverse-2x2 [[1 2] [2 4]])))))

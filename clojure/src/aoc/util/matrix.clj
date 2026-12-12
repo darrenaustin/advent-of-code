@@ -26,3 +26,27 @@
    Example: (rotate-right [[1 2] [3 4]]) => [[3 1] [4 2]]"
   [coll]
   ((comp flip-horizontal transpose) coll))
+
+(defn multiply
+  "Multiplies two matrices (vectors of row vectors).
+   Example: (multiply [[1 2] [3 4]] [[5 6] [7 8]]) => [[19 22] [43 50]]"
+  [a b]
+  (let [cols (transpose b)]
+    (mapv (fn [row] (mapv (fn [col] (reduce + (map * row col))) cols)) a)))
+
+(defn multiply-vector
+  "Multiplies a matrix by a vector, returning a vector.
+   Example: (multiply-vector [[1 2] [3 4]] [5 6]) => [17 39]"
+  [m v]
+  (mapv (fn [row] (reduce + (map * row v))) m))
+
+(defn inverse-2x2
+  "Returns the inverse of a 2x2 matrix using exact (ratio) arithmetic.
+   Throws if the matrix is singular.
+   Example: (inverse-2x2 [[1 2] [3 4]]) => [[-2 1] [3/2 -1/2]]"
+  [[[a b] [c d]]]
+  (let [det (- (* a d) (* b c))]
+    (when (zero? det)
+      (throw (ex-info "Matrix is singular" {:matrix [[a b] [c d]]})))
+    [[(/ d det) (/ (- b) det)]
+     [(/ (- c) det) (/ a det)]]))
