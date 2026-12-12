@@ -36,7 +36,7 @@
        first
        :aunt))
 
-(defn part1 [input] (find-aunt input (constantly =)))
+(defn part1 [input] (find-aunt input {}))
 
 (defn part2 [input] (find-aunt input {:cats >
                                       :trees >

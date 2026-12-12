@@ -142,7 +142,7 @@
          visited {}]
     (if-let [[curr [d _]] (peek q)]
       (let [visited (assoc visited curr (get q curr))
-            q (pop q)
+            q (dissoc q curr)
             nbrs (neighbors curr)
             dist (->> nbrs
                       (remove #(contains? visited %))
@@ -171,7 +171,7 @@
       (if (> d min-goal-cost)
         (mapcat #(paths-from visited % start) goals)
         (let [visited (assoc visited curr (get q curr))
-              q (pop q)]
+              q (dissoc q curr)]
           (if (goal? curr)
             (recur q visited (conj goals curr) d)
             (let [nbrs (neighbors curr)
