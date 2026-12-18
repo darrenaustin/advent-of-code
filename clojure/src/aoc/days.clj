@@ -246,4 +246,5 @@
    [aoc2026.day04]
    [aoc2026.day05]
    [aoc2026.day06]
-   [aoc2026.day07]))
+   [aoc2026.day07]
+   [aoc2026.day08]))
